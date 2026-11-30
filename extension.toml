@@ -1,0 +1,22 @@
+id = "zed-latex-preview"
+name = "Zed LaTeX Preview"
+version = "0.1.0"
+schema_version = 1
+description = "Preview LaTeX formulas and documents from Zed, using tectonic."
+repository = "https://github.com/haroldmuller/zed-latex-preview"
+authors = ["haroldmuller"]
+themes = []
+icon_themes = []
+languages = []
+capabilities = []
+
+[lib]
+kind = "Rust"
+version = "0.7.0"
+
+[language_servers.zed-latex-preview]
+name = "Zed LaTeX Preview"
+language = "LaTeX"
+languages = []
+
+[language_servers.zed-latex-preview.language_ids]
