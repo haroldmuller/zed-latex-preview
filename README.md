@@ -79,6 +79,16 @@ enough.
 - If Zed does not handle `window/showDocument`, the extension falls back to
   opening the image with the `zed` CLI.
 
+## File access
+
+- **Reads:** `.tex` files in the folder of the file you edit and in its parent
+  folder, to find the root document, and the files it includes.
+- **Writes:** the root PDF (`main.pdf`, next to the root `.tex`), on save and with
+  **LaTeX: recompile and save PDF**. Previews and build output go to
+  `$TMPDIR/latex-preview-lsp/`.
+- **Other:** `tectonic` downloads LaTeX packages into its own cache the first time
+  they are needed. The extension does not manage that cache.
+
 ## Project layout
 
 ```
