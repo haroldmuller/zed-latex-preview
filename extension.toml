@@ -1,4 +1,4 @@
-id = "zed-latex-preview"
+id = "latex-preview-lsp"
 name = "Zed LaTeX Preview"
 version = "0.1.0"
 schema_version = 1
@@ -14,9 +14,9 @@ capabilities = []
 kind = "Rust"
 version = "0.7.0"
 
-[language_servers.zed-latex-preview]
+[language_servers.latex-preview-lsp]
 name = "Zed LaTeX Preview"
 language = "LaTeX"
 languages = []
 
-[language_servers.zed-latex-preview.language_ids]
+[language_servers.latex-preview-lsp.language_ids]

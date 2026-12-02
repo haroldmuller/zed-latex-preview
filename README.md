@@ -75,7 +75,7 @@ enough.
 ## Notes
 
 - Compilation reads the file **as saved on disk**. Save first (`cmd-s`).
-- Temporary files live in `$TMPDIR/zed-latex-preview/`.
+- Temporary files live in `$TMPDIR/latex-preview-lsp/`.
 - If Zed does not handle `window/showDocument`, the extension falls back to
   opening the image with the `zed` CLI.
 
@@ -86,6 +86,5 @@ extension.toml     extension manifest; registers the language server
 Cargo.toml         Rust crate (compiled to WebAssembly)
 src/lib.rs         embeds server/server.js and launches it with `node`
 server/server.js   dependency-free LSP server: code actions, compilation, PNG and PDF output
-sample-project/    small two-file project for trying the extension
 LICENSE            MIT
 ```

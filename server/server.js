@@ -121,7 +121,7 @@ function runTool(bin, args, cwd) {
 }
 
 function previewDir(sub = "") {
-  const dir = path.join(os.tmpdir(), "zed-latex-preview", sub);
+  const dir = path.join(os.tmpdir(), "latex-preview-lsp", sub);
   fs.mkdirSync(dir, { recursive: true });
   return dir;
 }
@@ -584,7 +584,7 @@ function handleMessage(msg) {
           codeActionProvider: true,
           executeCommandProvider: { commands: [CMD_RENDER_FORMULA, CMD_COMPILE_DOCUMENT, CMD_EXPORT_PDF] },
         },
-        serverInfo: { name: "zed-latex-preview", version: SERVER_VERSION },
+        serverInfo: { name: "latex-preview-lsp", version: SERVER_VERSION },
       });
 
     case "initialized":
